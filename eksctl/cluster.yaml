@@ -1,0 +1,15 @@
+apiVersion: eksctl.io/v1alpha5
+kind: ClusterConfig
+
+metadata:
+  name: k8s-starter
+  region: us-west-2
+  version: "1.31"
+
+managedNodeGroups:
+  - name: starter-workers
+    instanceType: t3.small
+    desiredCapacity: 2
+    minSize: 1
+    maxSize: 2
+    volumeSize: 20
