@@ -9,7 +9,7 @@ metadata:
 managedNodeGroups:
   - name: starter-workers
     instanceType: t3.small
-    desiredCapacity: 2
+    desiredCapacity: 3
     minSize: 1
     maxSize: 2
     volumeSize: 20
